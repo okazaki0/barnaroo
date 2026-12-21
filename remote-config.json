@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "ads": {
+    "interstitialEnabled": true,
+    "graceMinutes": 5,
+    "interstitialFromLevel": 5,
+    "interstitialGapSec": 45,
+    "firstSessionLevelsPerInterstitial": 2,
+    "bannerEnabled": true,
+    "bannerFromLevel": 3,
+    "bannerInLevel": true,
+    "appOpenEnabled": true,
+    "appOpenMinBackgroundSec": 30,
+    "appOpenCooldownHours": 4,
+    "removeAdsOfferAfter": 3,
+    "winCoinMultiplier": 2,
+    "extraMovesReward": 5,
+    "dailyGiftCoins": 60,
+    "freeCoinsAdReward": 40,
+    "freeCoinsAdsPerDay": 5
+  }
+}
